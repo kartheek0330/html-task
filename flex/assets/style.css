@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#041c4d;
+    color:#fff;
+}
+
+/* Navbar */
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:100;
+    background:rgba(0,0,0,0.2);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#2f7cff;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#2f7cff;
+}
+
+.btn{
+    text-decoration:none;
+    background:#2f7cff;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0d5cff;
+}
+
+/* Hero Section */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:100px 8%;
+    background:linear-gradient(to right,#051937,#002f6c);
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:80%;
+    max-width:450px;
+    filter:drop-shadow(0 0 25px #4da6ff);
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero-content h2{
+    font-size:42px;
+    color:#2f7cff;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+    color:#ddd;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.btn-outline{
+    background:transparent;
+    border:2px solid #2f7cff;
+}
+
+.btn-outline:hover{
+    background:#2f7cff;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:35px;
+    }
+
+    .hero-content h2{
+        font-size:30px;
+    }
+
+    .buttons{
+        justify-content:center;
+    }
+}
